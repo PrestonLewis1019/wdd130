@@ -1,0 +1,105 @@
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Page background */
+body {
+    background: linear-gradient(to bottom, #0d0d0d, #1a1a1a); /* dark night sky */
+    color: #f9f9f9;
+}
+
+/* Wrapper styling */
+#wrapper {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #2c2c2c;
+    border-radius: 15px;
+    box-shadow: 0 0 30px #000 inset, 0 0 20px #ff8c00;
+}
+
+/* Header and navigation */
+header {
+    background-color: #ff4500;
+    padding: 20px 0;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 0 20px #ff4500;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+nav ul li {
+    font-weight: bold;
+    cursor: pointer;
+    color: #fff;
+    transition: 0.3s;
+}
+
+nav ul li:hover {
+    color: #ffff00;
+    text-shadow: 0 0 10px #ffff00;
+}
+
+/* Main heading */
+h1 {
+    text-align: center;
+    font-size: 3.5rem;
+    margin: 30px 0;
+    color: #ffda44;
+    text-shadow: 0 0 10px #ff4500, 0 0 20px #ff8c00;
+}
+
+/* Image styling */
+img {
+    display: block;
+    max-width: 400px;
+    margin: 0 auto 30px;
+    border: 5px solid #ff4500;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #ff8c00;
+}
+
+/* Sections */
+section {
+    background-color: #1a1a1a;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px #000 inset;
+    transition: transform 0.3s;
+}
+
+section:hover {
+    transform: translateY(-5px);
+}
+
+section h2 {
+    color: #ff8c00;
+    margin-bottom: 10px;
+    text-shadow: 0 0 8px #ff4500;
+}
+
+section p {
+    line-height: 1.6;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #ff4500;
+    border-radius: 15px;
+    color: #fff;
+    font-weight: bold;
+    box-shadow: 0 0 20px #ff8c00;
+}

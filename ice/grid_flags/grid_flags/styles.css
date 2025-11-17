@@ -1,0 +1,132 @@
+.flag {
+  width: 300px;
+  height: 200px;
+  display: grid;
+  border: 2px solid #000;
+  margin: 10px;
+}
+
+/* Chile */
+.flag.chile {
+  grid-template-areas:
+    "blue white"
+    "blue red";
+  grid-template-columns: 1fr 2fr;
+  grid-template-rows: 1fr 1fr;
+}
+
+.chile .blue {
+  background: #0033a0;
+  grid-area: blue;
+}
+
+.chile .white {
+  background: white;
+  grid-area: white;
+}
+
+.chile .red {
+  background: #d52b1e;
+  grid-area: red;
+}
+
+/* Optional star (for extra detail) */
+.chile .star {
+  grid-area: blue;
+  justify-self: center;
+  align-self: center;
+  width: 30px;
+  height: 30px;
+  background: white;
+  clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 
+                     68% 57%, 79% 91%, 50% 70%, 
+                     21% 91%, 32% 57%, 2% 35%, 
+                     39% 35%);
+}
+#denmark {
+  background: #c60c30;
+  display: grid;
+  grid-template-columns: 2fr 0.4fr 5fr;
+  grid-template-rows: 4fr 0.4fr 4fr;
+     height: 200px;
+            width: 300px;
+}
+
+#denmark #dred1 {
+  background: #c60c30;
+  grid-column: 1 / -1;
+  grid-row: 1 / 2;
+}
+
+#denmark #dred2 {
+  background: #c60c30;
+  grid-column: 1 / -1;
+  grid-row: 3 / 4;
+}
+
+#denmark #dred3 {
+  background: white;
+  grid-column: 2 / 3;
+  grid-row: 1 / 4;
+}
+
+#denmark #dred4 {
+  background: white;
+  grid-column: 1 / 4;
+  grid-row: 2 / 3;
+}
+
+
+#finland  {
+    background: white;
+    display: grid;
+    grid-template-columns: 3fr 1fr 6fr;
+    grid-template-rows: 3fr 1fr 3fr;
+       height: 200px;
+            width: 300px;
+}
+
+#finland #fwhite1 {
+    background: #003580;
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+}
+
+#finland #fwhite2  {
+    background: #003580;
+    grid-column: 2/ -3;
+    grid-row : 1 / -1;
+
+}
+
+#finland #fwhite3 {
+  background: #003580;
+  grid-column: 1 / -1;
+  grid-row: 2 / 3;
+}
+
+#benin {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  grid-template-rows: 1fr 1fr;
+     height: 200px;
+            width: 300px;
+}
+
+#benin #bgreen {
+  background: #008751;
+  grid-column: 1 / 2;
+  grid-row: 1 / 3;
+}
+
+#benin #byellow {
+  background: #fcd116;
+  grid-column: 2 / 3;
+  grid-row: 1 / 2;
+}
+
+#benin #bred {
+  background: #e8112d;
+  grid-column: 2 / 3;
+  grid-row: 2 / 3;
+}
