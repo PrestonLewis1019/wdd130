@@ -1,0 +1,130 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #E8ECEC;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+main {
+  margin: 20px;
+  padding: 15px;
+  background-color: #E8ECEC;
+  background-image: url("images/christus.webp");
+  background-size: cover; /* Optional: scales image to cover the area */
+  background-position: center; /* Centers the image */
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.card {
+  position: relative;
+  width: 410px;
+  height: 300px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+  background-color: #000;
+}
+
+
+
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  color: white;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  padding-top: 25px;
+}
+
+
+h1 {
+  margin: 0;
+  font-size: 28px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+h2 {
+  margin-top: 20px;
+  font-size: 20px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+
+.circle {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 5px solid white;
+  overflow: hidden;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+
+.circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.circle:hover img {
+  transform: scale(1.1);
+}
+
+
+.first-presidency {
+  display: flex;
+  justify-content: center;
+  gap: 30px; 
+  margin-bottom: 25px;
+}
+
+.first-presidency .circle {
+  width: 110px;
+  height: 110px;
+}
+
+
+
+.first-presidency .circle:nth-child(2) {
+  width: 120px;
+  height: 120px; 
+  justify-self: center; 
+}
+
+.quorum-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 110px); 
+  justify-content: center;
+  gap: 30px;
+  margin-top: 15px;
+}
+
+.quorum-grid .circle {
+  width: 110px;
+  height: 110px;
+}
+
+
+.bottom-three-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 30px; 
+  margin-bottom: 25px;}
